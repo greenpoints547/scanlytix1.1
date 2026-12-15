@@ -1,0 +1,23 @@
+SCANLYTIX — START HERE
+
+1) Extract this ZIP folder.
+2) Install Node.js LTS and Python 3.12+.
+3) Open the extracted scanlytix-app folder in VS Code.
+4) Open Terminal and run:
+   py -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   py app.py
+5) Open a SECOND VS Code terminal and run:
+   cd frontend
+   npm install
+   npm run dev
+6) Open http://localhost:5173
+7) Register an account, upload a JPG/PNG CT image, run the demo workflow, and open Reports.
+
+IMPORTANT:
+- This is a functional academic workflow prototype, not a validated medical diagnostic product.
+- The AI analysis action is explicitly simulated until a trained, validated model is integrated.
+- Local development stores data in scanlytix.db and image files in uploads/.
+- For Vercel, configure PostgreSQL + Supabase Storage environment variables as explained in README.md.
+- A live Vercel URL has not been created because deployment requires access to your Vercel and Supabase accounts.
